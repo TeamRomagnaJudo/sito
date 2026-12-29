@@ -1,7 +1,7 @@
 +++
 title = "Danilo Naldi"
-role = "Istruttore e Presidente"
-gym = "Lugo"
+role = ["Presidente", "Istruttore"]
+# gym = "Lugo"
 photo = "danilo-naldi.jpeg"
 weight = 10
 active = true

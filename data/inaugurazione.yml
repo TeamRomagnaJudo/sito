@@ -1,0 +1,11 @@
+# Fascia temporanea in cima alla home: inaugurazione della nuova palestra.
+# Sparisce da sola dopo la data "fino_al" (compresa), senza ripubblicare il sito.
+# Per toglierla subito: attiva: false
+# (L'etichetta "Nuova sede" in "Dove siamo" è indipendente: vedi data/sedi.yml)
+
+attiva: true
+titolo: "Inaugurazione nuova palestra"
+data: "2027-01-09"         # giorno dell'inaugurazione (AAAA-MM-GG)
+ora: "ore 15:00-17:30"                    # es. "ore 15:00-17:30"; lasciare "" per non mostrarla
+fino_al: "2027-01-31"      # ultimo giorno in cui mostrare la fascia (AAAA-MM-GG)
+sede: lugo                 # -> id in data/sedi.yml ("Come arrivare" porta a questa sede)

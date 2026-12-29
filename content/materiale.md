@@ -4,7 +4,6 @@ menu = "materiale"
 
 +++
 
-# Materiale
 In questa pagina trovate la modulistica per iscrivervi ai corsi.
 
 ## Iscrizioni

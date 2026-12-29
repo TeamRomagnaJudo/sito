@@ -72,6 +72,18 @@ h1, h2, h3 { line-height: 1.15; font-weight: 800; }
 .site-nav a:hover { background: $bg-alt; text-decoration: none; }
 .site-header__cta { padding: .55rem 1.1rem; }
 
+// --- Inaugurazione (fascia temporanea, data/inaugurazione.yml) -------------
+.opening { background: $blue; color: #fff; }
+.opening__inner { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.25rem; padding-block: .9rem; }
+.opening__title { margin: 0; font-size: 1.35rem; letter-spacing: -.01em; }
+.opening__date { @extend %cartello; margin: 0; }
+.opening__time { white-space: nowrap; font-weight: 400; font-size: .9em; letter-spacing: -.015em; }
+.opening__links { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin: 0 0 0 auto; }
+.opening__links a { padding-block: .3rem; color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: .25em; }
+
+// Cartello giallo, condiviso da fascia inaugurazione ed etichetta "nuova sede"
+%cartello { padding: .4rem .85rem; border-radius: 8px; background: $yellow; color: $blue; font-weight: 800; line-height: 1.3; }
+
 // --- Hero ------------------------------------------------------------------
 .hero {
     background: linear-gradient(180deg, #fff 0%, $bg-alt 100%);
@@ -133,9 +145,18 @@ h1, h2, h3 { line-height: 1.15; font-weight: 800; }
 
 // --- Sedi ------------------------------------------------------------------
 .sedi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
-.sede { background: $bg; border: 1px solid $line; border-radius: $radius; overflow: hidden; }
+.sede { position: relative; scroll-margin-top: 3.5rem; background: $bg; border: 1px solid $line; border-radius: $radius; }
 .sede__map { display: block; }
-.sede__map img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.sede__da { font-weight: 400; }
+.sede__novita {
+    @extend %cartello;
+    // sporge dal riquadro: il bordo alto è allineato al titolo "Dove siamo" (altezza titolo + margine)
+    position: absolute; z-index: 1; pointer-events: none;
+    top: calc(-1.15 * clamp(1.6rem, 4vw, 2.2rem) + .5rem); right: -1.5rem; width: min-content; padding: 1rem 1.1rem;
+    text-align: center; font-size: .95rem; transform: rotate(7deg); box-shadow: 0 6px 18px rgba(0,0,0,.3);
+    strong { display: block; margin-bottom: .5rem; font-size: clamp(1.7rem, 7vw, 2.3rem); font-weight: 800; line-height: .95; letter-spacing: -.03em; }
+}
+.sede__map img { border-radius: ($radius - 1px) ($radius - 1px) 0 0; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .sede__body { padding: 1.25rem 1.4rem 1.5rem; }
 .sede__nome { margin: 0 0 .2rem; font-size: 1.3rem; }
 .sede__struttura { margin: 0 0 .4rem; color: $muted; font-weight: 600; }
@@ -220,6 +241,17 @@ h1, h2, h3 { line-height: 1.15; font-weight: 800; }
     .site-nav { order: 3; width: 100%; margin-left: 0; }
     .site-nav ul { justify-content: center; }
     .site-header__cta { margin-left: auto; }
+    html { scroll-padding-top: 128px; } // header su due righe
+    .opening__links { margin-left: 0; }
+    .sede__novita { right: -.6rem; }
     .chi { grid-template-columns: 1fr; }
     .chi__media { order: -1; max-width: 320px; }
+}
+
+// Telefoni stretti: tiene l'header su due righe
+@media (max-width: 430px) {
+    .site-header__inner { column-gap: .5rem; }
+    .site-header__brand { font-size: 1.1rem; }
+    .site-header__cta { padding-inline: .9rem; }
+    .site-nav a { padding-inline: .45rem; font-size: .9rem; }
 }

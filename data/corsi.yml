@@ -4,11 +4,15 @@
 # Stagione in corso e avviso mostrato in cima alla pagina Corsi.
 # Lasciare "avviso" vuoto ("") per non mostrare alcun avviso.
 stagione: "2025/26"
-avviso: "I corsi per la stagione 2025/26 sono attivi da lunedì 15 settembre!"
+avviso: "I corsi per la stagione 2026/27 sono attivi da lunedì 15 settembre!"
+# avviso: "Sabato 9 Gennaio 2027, inaugurazione della nuova palestra in Via Vecchio Macello, 34 - Lugo"
 
 calendario:
   - sede: lugo
     corsi:
+      - fascia: "4-6 anni"
+        orario: "17:00-18:00"
+        giorni: [mercoledì]
       - fascia: "6-9 anni"
         orario: "17:00-18:00"
         giorni: [lunedì, venerdì]

@@ -1,7 +1,8 @@
 +++
 date = "2017-08-10T22:25:00+02:00"
 title = "Paolo Berretti"
-role = "Maestro e Fondatore"
+role = ["Maestro Benemerito", 
+    "Fondatore"]
 gym = "Castelbolognese"
 photo = "paolo-beretti.jpeg"
 weight = 5
@@ -14,7 +15,7 @@ Fondatore del Team Romagna Judo.
 
 <!--more-->`
 
-# Maestro Paolo Berretti - cintura nera 7° Dan
+# Maestro Paolo Berretti - cintura nera 8° Dan
 
 ### Fondatore del Team Romagna Judo
 
@@ -34,6 +35,6 @@ Berretti fonde in sé i caratteri decisivi: la correttezza, la disciplina (richi
 
 La squadra annovera Campioni Italiani ed atleti che sono entrati nel giro delle rappresentative nazionali e convocati più volte per stages tecnici federali, citandone solo alcuni ricordiamo: Fabio Pucci, Tania Ferrera, Federica Tuccio, Fabio Miranda e Alessandro Graziano. Nel 2003, il TRJ ha conquistato anche un titolo europeo con **Laura Bucchi**, incoronata Campionessa d’Europa. Laura è stata inoltre, più volte campionessa nazionale nelle categorie minori, tricolore assoluto e terza classificata ai Campionati Europei Juniores di Cipro 2000. Nel corso di tutti questi anni vissuti prima come agonista poi come Maestro, Paolo Berretti ha avuto varie nomine di Commissario Tecnico e nel Febbraio 2005 è stato nominato per la quarta volta Commissario Tecnico Regionale. Sempre nel Febbraio 2005 il Consiglio Federale FIJLKAM ha conferito alla sua società sportiva la Medaglia d’Onore al Merito sportivo. Dall’inizio della sua carriera di Maestro fino al 2013, Paolo Berretti ha visto conquistare sotto la sua preparazione ben oltre 60 cinture nere.
 
-Nel marzo 2013 Paolo Berretti ha conquistato inoltre il 7° Dan, conferitogli da **Matteo Pellicone**, presidente Fijlkam (Federazione Italiana di Judo Lotta Karate e Arti Marziali).
+Nel marzo 2013 Paolo Berretti ha conquistato inoltre il 7° Dan, conferitogli da **Matteo Pellicone**, presidente Fijlkam (Federazione Italiana di Judo Lotta Karate e Arti Marziali); nell'ottobre 2026, gli è stato riconosciuto l'8° Dan dal presidente in carica **Giovanni Morsiani**.
 
 Il Team Romagna Judo tuttavia vanta anche un forte impegno sociale che mantiene ormai da tre anni con un corso gratuito di difesa personale rivolto a uomini e donne. Il corso che ha luogo sia nella sede di Lugo che in quella di Ravenna, continua a regalarci soddisfazioni nelle numerose adesioni che ogni anno raccogliamo, sinonimo dell’utilità del corso.

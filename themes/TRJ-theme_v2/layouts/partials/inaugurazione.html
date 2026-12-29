@@ -1,0 +1,22 @@
+{{/* Fascia temporanea per la nuova palestra: contenuti e scadenza in data/inaugurazione.yml */}}
+{{ with .Site.Data.inaugurazione }}
+{{ $scadenza := printf "%sT23:59:59+01:00" .fino_al }}
+{{ if and .attiva (now.Before (time.AsTime $scadenza)) }}
+{{ $giorno := time.AsTime .data }}
+<section class="opening" id="inaugurazione" aria-labelledby="inaugurazione-titolo" data-scadenza="{{ $scadenza }}">
+    <div class="wrap opening__inner">
+        <h2 class="opening__title" id="inaugurazione-titolo">{{ .titolo }}</h2>
+        <p class="opening__date"><time datetime="{{ .data }}">{{ time.Format "Monday 2 January 2006" $giorno }}</time>{{ with .ora }}, <span class="opening__time">{{ . }}</span>{{ end }}</p>
+        <p class="opening__links">
+            <a href="#{{ .sede }}">Come arrivare</a>
+        </p>
+    </div>
+</section>
+<script>
+(function () {
+    var el = document.getElementById('inaugurazione');
+    if (new Date() > new Date(el.getAttribute('data-scadenza'))) el.remove();
+})();
+</script>
+{{ end }}
+{{ end }}

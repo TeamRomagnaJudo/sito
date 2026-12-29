@@ -4,7 +4,10 @@
 
 - id: lugo
   nome: Lugo
-  indirizzo: "Via Di Giù, 10 - Lugo (RA)"
+  novita:                        # cartello giallo sulla mappa; togliere queste 3 righe per nasconderlo
+    titolo: "Nuova sede"
+    periodo: "Gennaio 2027"
+  indirizzo: "Via Macello Vecchio, 34 - Lugo (RA)"
   mappa_url: https://maps.app.goo.gl/DRyebYqbNd8X5dz17
   mappa_img: /images/maps/lugo.png
 

@@ -1,12 +1,15 @@
 {{ define "main" }}
 {{ $logo := resources.Get "images/1.png" }}
 
+{{/* ---------- 0. INAUGURAZIONE (temporanea) ---------- */}}
+{{ partial "inaugurazione.html" . }}
+
 {{/* ---------- 1. HERO ---------- */}}
 <section class="hero" id="top">
     <div class="wrap hero__inner">
         {{ with $logo }}{{ $r := .Resize "1000x" }}<div class="hero__logo"><img src="{{ $r.RelPermalink }}" alt="Team Romagna Judo 1972" width="{{ $r.Width }}" height="{{ $r.Height }}"></div>{{ end }}
         <h1 class="sr-only">Team Romagna Judo 1972</h1>
-        <p class="hero__tagline">Judo a Lugo e Castel Bolognese — per bambini, ragazzi e adulti</p>
+        <p class="hero__tagline"><b>Judo</b> a <b>Lugo</b> e <b>Castel Bolognese</b><br>per bambini, ragazzi e adulti</p>
         {{ with .Site.Data.corsi.avviso }}<p class="hero__notice">{{ . }}</p>{{ end }}
         <a class="btn btn--primary btn--lg" href="#contatti">Contattaci</a>
     </div>
@@ -73,6 +76,7 @@
         <div class="sedi-grid">
             {{ range .Site.Data.sedi }}
                 <div class="sede" id="{{ .id }}">
+                    {{ with .novita }}<span class="sede__novita"><strong>{{ .titolo }}</strong> <span class="sede__da">da</span>&nbsp;{{ .periodo }}</span>{{ end }}
                     <a class="sede__map" href="{{ .mappa_url }}" target="_blank" rel="noopener">
                         <img src="{{ .mappa_img }}" alt="Mappa {{ .nome }}" loading="lazy">
                     </a>
@@ -95,7 +99,7 @@
         <div class="chi">
             <div class="chi__text">
                 <p>Il Team Romagna Judo nasce nel <strong>1972</strong> dalla passione del
-                <strong>Maestro Paolo Berretti</strong>, cintura nera 7° Dan e <strong>fondatore</strong>
+                <strong>Maestro Paolo Berretti</strong>, cintura nera 8° Dan e <strong>fondatore</strong>
                 della società. Oggi la presidenza è affidata a <strong>Danilo Naldi</strong>.</p>
                 <p>Negli anni il TRJ è diventato una delle principali realtà agonistiche dell’Emilia-Romagna —
                 con titoli regionali, nazionali ed europei e oltre 60 cinture nere formate.</p>
@@ -116,7 +120,7 @@
                         {{ with $t.Params.photo }}<img class="staff__photo" src="/images/staff/{{ . }}" alt="{{ $t.Title }}" loading="lazy">{{ end }}
                         <div class="staff__body">
                             <h4 class="staff__nome">{{ $t.Title }}</h4>
-                            <p class="staff__ruolo">{{ $t.Params.role }}{{ with $t.Params.gym }} · {{ . }}{{ end }}</p>
+                            {{ with $t.Params.role }}<p class="staff__ruolo">{{ delimit . " · " }}</p>{{ end }}
                             <div class="staff__bio">{{ $t.Summary }}</div>
                             {{ if $t.Truncated }}<a class="staff__more" href="{{ $t.RelPermalink }}">Scopri di più →</a>{{ end }}
                         </div>
@@ -190,7 +194,7 @@
             <a class="btn btn--whatsapp btn--lg" href="https://wa.me/393387918514" target="_blank" rel="noopener">WhatsApp</a>
         </div>
         <div class="contatti__info">
-            <p>Sede principale: Via Di Giù, 10 — 48022 Lugo (RA)</p>
+            <p>Sede principale: Via Macello Vecchio, 34 — 48022 Lugo (RA)</p>
         </div>
     </div>
 </section>
