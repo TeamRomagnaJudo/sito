@@ -117,7 +117,8 @@
             <div class="staff-grid">
                 {{ range $t := . }}
                     <div class="staff">
-                        {{ with $t.Params.photo }}<img class="staff__photo" src="/images/staff/{{ . }}" alt="{{ $t.Title }}" loading="lazy">{{ end }}
+                        {{ with $t.Params.photo }}<img class="staff__photo" src="/images/staff/{{ . }}" alt="{{ $t.Title }}" loading="lazy">
+                        {{- else }}<svg class="staff__photo staff__photo--vuota" viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="29" r="13"/><path d="M12 76c0-17 11-28 26-28s26 11 26 28z"/></svg>{{ end }}
                         <div class="staff__body">
                             <h4 class="staff__nome">{{ $t.Title }}</h4>
                             {{ with $t.Params.role }}<p class="staff__ruolo">{{ delimit . " · " }}</p>{{ end }}

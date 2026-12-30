@@ -171,8 +171,11 @@ h1, h2, h3 { line-height: 1.15; font-weight: 800; }
 .chi-staff { margin-top: 2.75rem; }
 .chi-staff__title { font-size: 1.35rem; margin: 0 0 1.5rem; }
 .staff-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 1.25rem; }
+@media (min-width: 761px) { .staff-grid { grid-auto-rows: 1fr; } } // riquadri tutti della stessa altezza
 .staff { display: flex; gap: 1.1rem; align-items: flex-start; background: $bg; border: 1px solid $line; border-radius: $radius; padding: 1.25rem 1.35rem; }
 .staff__photo { width: 76px; height: 76px; border-radius: 50%; object-fit: cover; flex: none; }
+// Senza foto: sagoma generica, così i testi restano allineati
+.staff__photo--vuota { display: block; background: rgba($blue, .08); fill: rgba($blue, .4); }
 .staff__body { min-width: 0; }
 .staff__nome { margin: 0; font-size: 1.1rem; }
 .staff__ruolo { margin: .15rem 0 .55rem; color: $red; font-weight: 700; font-size: .8rem; text-transform: uppercase; letter-spacing: .03em; }
