@@ -125,6 +125,7 @@
                             <div class="staff__bio">{{ $t.Summary }}</div>
                             {{ if $t.Truncated }}<a class="staff__more" href="{{ $t.RelPermalink }}">Scopri di più →</a>{{ end }}
                         </div>
+                        {{ with $t.Params.card }}<a class="staff__card" href="{{ . }}" target="_blank" rel="noopener" title="Tessera Fijlkam"><img src="/images/fijlkam-logo.jpg" alt="Tessera Fijlkam di {{ $t.Title }}" width="256" height="415" loading="lazy"></a>{{ end }}
                     </div>
                 {{ end }}
             </div>

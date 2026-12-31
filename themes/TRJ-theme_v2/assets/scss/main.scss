@@ -177,6 +177,10 @@ h1, h2, h3 { line-height: 1.15; font-weight: 800; }
 // Senza foto: sagoma generica, così i testi restano allineati
 .staff__photo--vuota { display: block; background: rgba($blue, .08); fill: rgba($blue, .4); }
 .staff__body { min-width: 0; }
+// Logo Fijlkam con link alla tessera ("card" nel front-matter); il padding allarga l'area cliccabile
+.staff__card { flex: none; margin: -.75rem -.75rem 0 auto; padding: .75rem; }
+.staff__card img { width: 20px; height: auto; filter: grayscale(1) opacity(.45); transition: filter .15s ease; }
+.staff__card:hover img, .staff__card:focus-visible img { filter: grayscale(0) opacity(1); }
 .staff__nome { margin: 0; font-size: 1.1rem; }
 .staff__ruolo { margin: .15rem 0 .55rem; color: $red; font-weight: 700; font-size: .8rem; text-transform: uppercase; letter-spacing: .03em; }
 .staff__bio { color: $muted; font-size: .92rem; }
